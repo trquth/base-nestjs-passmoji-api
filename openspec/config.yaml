@@ -1,0 +1,10 @@
+schema: spec-driven
+
+context: |
+  Passmoji API (NestJS, TypeORM on Postgres). A change is named `<type>-<capability>-<MM-YY>`
+  (type: feat, fix, refactor, perf, docs, test, chore; date = month and year it was opened), for example
+  `feat-admin-accounts-12-26`. Its spec is `specs/<capability>/spec.md`, where the capability is a stable
+  kebab-case noun phrase with no type and no date (`auth`, `admin-accounts`). An update that only modifies an
+  archived capability uses MODIFIED requirements that restate the whole requirement and keep its scenario names.
+  Scenarios name the HTTP method and path, the status and the ErrorCode, and quote user-visible messages exactly.
+  Write artifacts in English. Full rules: "Spec naming" and "Spec format" in AGENTS.md.
