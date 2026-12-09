@@ -2,6 +2,8 @@
 
 ## Env vars
 
+The server (`main.ts`) reads `.env` from the working directory; variables already set in the environment win. `pnpm db:*` reads `DATABASE_URL` from `.env` too. Tests never read `.env`.
+
 | Name | Required | Notes |
 |---|---|---|
 | `DATABASE_URL` | yes | Postgres connection string. TLS unless the host is local or `sslmode=disable`. |

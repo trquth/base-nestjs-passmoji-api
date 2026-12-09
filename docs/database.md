@@ -31,7 +31,7 @@ In `src/database/migrations/`, listed in order in `migrations/index.ts`, each wi
 2. `AdminAccounts1796600100000`: admin name, email, role. An existing admin row becomes the owner with the email in `ADMIN_EMAIL` (required only then).
 3. `AdminInactivity1796600200000`: inactivity moves from `settings` to each admin.
 
-Commands (they build `dist/` first if needed; writes to a non-local host ask for confirmation):
+Commands (they build `dist/` first if needed; writes to a non-local host ask for confirmation, and with no terminal (CI, Claude Code's `!`) they stop unless given `--yes` or `DB_YES=1`):
 
 ```
 pnpm db:migrate              # run pending migrations
